@@ -1,0 +1,13 @@
+{
+  "FolderOrderSettings":[
+    {"name":"tilesets","order":6,"path":"folders/tilesets.yy",},
+    {"name":"notes","order":5,"path":"folders/notes.yy",},
+    {"name":"objects","order":3,"path":"folders/objects.yy",},
+    {"name":"rooms","order":1,"path":"folders/rooms.yy",},
+    {"name":"scripts","order":4,"path":"folders/scripts.yy",},
+    {"name":"sprites","order":2,"path":"folders/sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"tileset","order":1,"path":"sprites/tileset/tileset.yy",},
+  ],
+}
