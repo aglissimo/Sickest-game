@@ -8,6 +8,8 @@
     {"name":"sprites","order":2,"path":"folders/sprites.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"path_obj","order":1,"path":"objects/path_obj/path_obj.yy",},
+    {"name":"path_sp","order":2,"path":"sprites/path_sp/path_sp.yy",},
     {"name":"tileset","order":1,"path":"sprites/tileset/tileset.yy",},
   ],
 }

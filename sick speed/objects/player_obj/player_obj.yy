@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"test_spr",
-    "path":"sprites/test_spr/test_spr.yy",
+    "name":"test_sp",
+    "path":"sprites/test_sp/test_sp.yy",
   },
   "spriteMaskId":null,
   "visible":true,

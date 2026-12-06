@@ -27,9 +27,11 @@
   "name":"sick speed",
   "resources":[
     {"id":{"name":"heya","path":"notes/heya/heya.yy",},},
+    {"id":{"name":"path_obj","path":"objects/path_obj/path_obj.yy",},},
     {"id":{"name":"player_obj","path":"objects/player_obj/player_obj.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"id":{"name":"test_spr","path":"sprites/test_spr/test_spr.yy",},},
+    {"id":{"name":"path_sp","path":"sprites/path_sp/path_sp.yy",},},
+    {"id":{"name":"test_sp","path":"sprites/test_sp/test_sp.yy",},},
     {"id":{"name":"tileset","path":"sprites/tileset/tileset.yy",},},
     {"id":{"name":"walls","path":"tilesets/walls/walls.yy",},},
   ],
