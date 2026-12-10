@@ -1,3 +1,3 @@
 //usually i use this for debugging
-
-draw_text(0,0, $"{velocity}")
+draw_set_font(big)
+draw_text(0,0, $"{[damage, velocity]}")
