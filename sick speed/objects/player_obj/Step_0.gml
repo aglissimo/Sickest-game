@@ -69,7 +69,7 @@ if hitty
 	{
 		instance_destroy(hitty)
 		i_frames = i_frames_max
-		state = [2, 5]
+		state = [2, 0]
 	}
 	if state[0] == 1 or grace
 	{
@@ -79,7 +79,7 @@ if hitty
 		velocity += 20
 	}
 }
-var attacky = collision_rectangle(x-sprite_width*2, y-sprite_height*2, x+sprite_width*2, y+sprite_height*2, bomber_obj, false, true)
+var attacky = collision_rectangle(x-sprite_width*2, y-sprite_height*2, x+sprite_width*2, y+sprite_height*2, enemy_parent, false, true)
 if attacky
 {
 	attacky.healthy -= velocity

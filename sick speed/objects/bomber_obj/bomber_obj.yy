@@ -12,7 +12,10 @@
     "name":"enemies",
     "path":"folders/objects/enemies.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"enemy_parent",
+    "path":"objects/enemy_parent/enemy_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

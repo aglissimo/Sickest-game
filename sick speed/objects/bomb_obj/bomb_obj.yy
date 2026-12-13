@@ -38,8 +38,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"bullet_sp",
-    "path":"sprites/bullet_sp/bullet_sp.yy",
+    "name":"bomb_sp",
+    "path":"sprites/bomb_sp/bomb_sp.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -20,4 +20,4 @@ state = [0, infinity]
 
 
 i_frames = 0
-i_frames_max = 20
+i_frames_max = 0
