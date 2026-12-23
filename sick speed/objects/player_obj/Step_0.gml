@@ -1,5 +1,6 @@
 i_frames -= 1
 state[1] -= 1
+angle = angle mod (2*pi)
 if state[1] < 0
 {
 	if state[0] == 2

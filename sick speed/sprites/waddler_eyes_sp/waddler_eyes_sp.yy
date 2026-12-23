@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"sprites",
-    "path":"folders/sprites.yy",
+    "name":"waddler_sp",
+    "path":"folders/sprites/waddler_sp.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
